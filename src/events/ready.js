@@ -1,6 +1,10 @@
 const Logger = require("../logger");
 const logger = new Logger("Ready");
 
+
+
+
+
 module.exports = {
   name: "clientReady",
   once: true,
